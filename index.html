@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-Verse | Портфолио Миланы</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <header class="header">
+        <div class="logo">SPIDER<span>-VERSE</span></div>
+        <nav class="nav">
+            <a href="#home">Главная</a>
+            <a href="#about">О фильме</a>
+            <a href="#characters">Герои</a>
+            <a href="#abilities">Способности</a>
+            <a href="#quotes">Цитаты</a>
+        </nav>
+    </header>
+
+    <!-- Главный экран (Home) с фоновой картинкой spi.png -->
+    <section id="home" class="hero" style="background-image: url('spi.png');">
+        <div class="hero-content">
+            <h1 class="glow-text">ПОРТАЛ В ПАУЧЬЮ ВСЕЛЕННУЮ</h1>
+            <p class="hero-subtitle">Личное портфолио Миланы. Погружение в атмосферу боя, магии и супергероики.</p>
+            <a href="#about" class="btn-glow">Начать погружение</a>
+        </div>
+        <div class="web-decoration"></div>
+    </section>
+
+    <!-- О фильме (About) -->
+    <section id="about" class="section">
+        <h2 class="section-title">О ФИЛЬМЕ И ОБО МНЕ</h2>
+        <div class="about-container">
+            <div class="about-text box-glow-red">
+                <h3>Сюжет</h3>
+                <p>Мультивселенная рушится! Пауки из разных измерений объединяются, чтобы противостоять могущественным злодеям. Это история о жертвенности, дружбе и великой силе.</p>
+            </div>
+            <div class="about-text box-glow-blue">
+                <h3>Мой путь</h3>
+                <p>Привет! Я Милана, мне 14 лет. Я учусь, рисую и обожаю вселенную Человека-паука. Этот сайт — мой проект, где я совместила любовь к веб-разработке и супергеройский стиль.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Персонажи (Characters) -->
+    <section id="characters" class="section dark-bg">
+        <h2 class="section-title">КЛЮЧЕВЫЕ ГЕРОИ</h2>
+        <div class="grid-cards">
+            <div class="card">
+                <img src="man.png" alt="Питер Паркер" class="card-img">
+                <h3>Питер Паркер</h3>
+                <p>Оригинальный Человек-паук. Умный, ответственный и всегда готовый прийти на помощь.</p>
+            </div>
+            <div class="card">
+                <img src="pict.png" alt="Майлз Моралес" class="card-img">
+                <h3>Майлз Моралес</h3>
+                <p>Новый герой с уникальными способностями (невидимость и био-электричество).</p>
+            </div>
+            <div class="card">
+                <img src="spider.png" alt="Гвен Стейси" class="card-img">
+                <h3>Гвен Стейси</h3>
+                <p>Гвен-паук. Ловкая, сильная и невероятно стильная.</p>
+            </div>
+        </div>
+
+        <!-- Интерактивный квиз -->
+        <div class="quiz-container box-glow-red">
+            <h3>Мини-квиз: Кто оригинальный Человек-паук?</h3>
+            <div class="quiz-buttons">
+                <button class="quiz-btn">Питер</button>
+                <button class="quiz-btn">Майлз</button>
+                <button class="quiz-btn">Гвен</button>
+            </div>
+            <p id="quiz-result" class="quiz-result"></p>
+        </div>
+    </section>
+
+    <!-- Магия и Способности (Abilities) -->
+    <section id="abilities" class="section">
+        <h2 class="section-title">МАГИЯ И СПОСОБНОСТИ</h2>
+        <div class="grid-cards">
+            <div class="card box-glow-blue">
+                <h3>Паучье чутье</h3>
+                <p>Мистическое предчувствие опасности. Позволяет реагировать на угрозы за доли секунды.</p>
+            </div>
+            <div class="card box-glow-red">
+                <h3>Тенетники</h3>
+                <p>Высокотехнологичные устройства для создания прочной паутины.</p>
+            </div>
+            <div class="card box-glow-blue">
+                <h3>Мультивселенная</h3>
+                <p>Магические аномалии и искры, открывающие порталы между измерениями.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цитаты (Quotes) -->
+    <section id="quotes" class="section dark-bg">
+        <h2 class="section-title">ЛЕГЕНДАРНЫЕ ЦИТАТЫ</h2>
+        <div class="quotes-container">
+            <blockquote class="quote">
+                «С великой силой приходит великая ответственность».
+            </blockquote>
+            <blockquote class="quote">
+                «Каждый может носить маску. Каждый может быть героем».
+            </blockquote>
+            <blockquote class="quote">
+                «Это не просто маска. Это символ. Символ надежды».
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Подвал с контактами и политикой конфиденциальности -->
+    <footer class="footer">
+        <div class="footer-container">
+            
+            <!-- Колонка 1: Контакты -->
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul class="footer-list">
+                    <li>📧 <a href="mailto:milana@example.com">milana@example.com</a></li>
+                    <li>📱 <a href="tel:+375331234567">+375(33)-123-45-67</a></li>
+                    <li>📍 Гомель, Беларусь</li>
+                </ul>
+            </div>
+
+            <!-- Колонка 2: Соцсети -->
+            <div class="footer-col">
+                <h4>Соцсети</h4>
+                <ul class="footer-list">
+                    <li><a href="https://vk.com" target="_blank" rel="noopener noreferrer">VK</a></li>
+                    <li><a href="https://telegram.org" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+                    <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                </ul>
+            </div>
+
+            <!-- Колонка 3: Документы -->
+            <div class="footer-col">
+                <h4>Документы</h4>
+                <ul class="footer-list">
+                    <li><a href="#">Политика конфиденциальности</a></li>
+                    <li><a href="#">Пользовательское соглашение</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Spider-Verse Portfolio Миланы. Все права защищены.</p>
+            <p>Создано с ❤️ и CSS.</p>
+        </div>
+    </footer>
+
+    <!-- Скрипт для квиза -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const quizButtons = document.querySelectorAll('.quiz-btn');
+        const quizResult = document.getElementById('quiz-result');
+        const correctAnswer = 'Питер';
+
+        quizButtons.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                const answer = btn.textContent.trim();
+
+                quizButtons.forEach(function (b) {
+                    b.classList.remove('selected');
+                });
+                btn.classList.add('selected');
+
+                if (answer === correctAnswer) {
+                    quizResult.textContent = '✅ Правильно! Питер Паркер — оригинальный Человек-паук.';
+                    quizResult.className = 'quiz-result correct';
+                } else {
+                    quizResult.textContent = '❌ Неправильно! Попробуй ещё раз.';
+                    quizResult.className = 'quiz-result incorrect';
+                }
+            });
+        });
+    });
+    </script>
+
+</body>
+</html>
